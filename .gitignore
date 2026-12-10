@@ -1,0 +1,5 @@
+mnist/
+digit_model.mat
+*.asv
+*.mex*
+slprj/
